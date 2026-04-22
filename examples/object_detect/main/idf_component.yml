@@ -1,0 +1,5 @@
+dependencies:
+  esp32_s3_eye:
+    version: '*'
+  pedestrian_detect:
+    version: '*'
